@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | TechConnect</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">Tech<span>Connect.</span></a>
+
+        <nav>
+            <span class="organiser-label">Organiser Dashboard</span>
+            <a href="#" id="logout-link" class="nav-button">Logout</a>
+        </nav>
+    </header>
+
+    <main class="dashboard">
+
+        <div class="dashboard-heading">
+            <div>
+                <span class="tag">EVENT MANAGEMENT</span>
+                <h1>Registrations</h1>
+                <p>Manage your event participants.</p>
+            </div>
+        </div>
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <span>Total Registrations</span>
+                <h2 id="total-count">0</h2>
+                <p>Registered participants</p>
+            </div>
+
+        </section>
+
+        <section class="table-section">
+
+            <div class="table-heading">
+                <h2>Participants</h2>
+                <span class="tag">TECHCONNECT 2027</span>
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Participant</th>
+                            <th>Email Address</th>
+                            <th>Registration Date</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="registrations-body">
+                        <tr>
+                            <td colspan="3">Loading registrations...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2027 TechConnect. All rights reserved.</p>
+    </footer>
+<script src="/js/dashboard.js"></script>
+</body>
+</html>

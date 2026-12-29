@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organiser Login | TechConnect</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">Tech<span>Connect.</span></a>
+        <nav>
+            <a href="index.html">Home</a>
+        </nav>
+    </header>
+
+    <main class="form-page">
+
+        <div class="form-container login-container">
+
+            <span class="tag">ORGANISER AREA</span>
+
+            <h1>Welcome <span>Back.</span></h1>
+
+            <p class="form-description">
+                Sign in to manage event registrations.
+            </p>
+
+            <p id="login-error" class="form-error"></p>
+
+            <form id="login-form">
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Email"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="Enter your password"
+                        required>
+                </div>
+
+                
+                <p id="login-error" class="form-error"></p>
+
+                <button type="submit" class="button primary full-width">
+                    Sign In →
+                </button>
+
+            </form>
+
+            <a href="index.html" class="back-link">← Back to homepage</a>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>© 2027 TechConnect. All rights reserved.</p>
+    </footer>
+<script src="js/login.js"></script>
+</body>
+</html>
