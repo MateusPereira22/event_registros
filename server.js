@@ -100,16 +100,21 @@ app.post('/api/registrations', (req, res) => {
 });
 
 
+
 app.post('/api/login', async (req, res) => {
 
     const { email, password } = req.body;
 
     if (
-    typeof email !== 'string' ||
-    typeof password !== 'string' ||
-    !email.trim() ||
-    !password
-    ) 
+        typeof email !== 'string' ||
+        typeof password !== 'string' ||
+        !email.trim() ||
+        !password
+    ) {
+        return res.status(400).json({
+            error: 'Email and password are required.'
+        });
+    }
 
     try {
         const cleanEmail = email.trim().toLowerCase();
@@ -167,6 +172,7 @@ app.post('/api/login', async (req, res) => {
         });
     }
 });
+
 
 
 app.post('/api/logout', requireAuth, (req, res) => {
