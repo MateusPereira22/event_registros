@@ -112,9 +112,9 @@ The application implements several security measures:
 
 Developed as a university project by:
 
-    Mateus Pereira
+    Mateus Pereira - nº 30015575
 
-    Santiago Laranjo
+    Santiago Laranjo - nº 30014721
 
 9. Project Repository
 
