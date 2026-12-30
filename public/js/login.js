@@ -1,4 +1,3 @@
-
 const form = document.getElementById('login-form');
 const errorMessage = document.getElementById('login-error');
 
